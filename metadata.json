@@ -1,0 +1,6 @@
+{
+  "name": "Concurso da Educação do Bié",
+  "description": "Plataforma de candidatura para o Concurso de Ingresso da Educação do Bié com validação de BI, fotografia de rosto e certificado de habilitações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
